@@ -1,0 +1,8 @@
+{
+  "name": "SOLEMAR Tunisie — Expert du Matelas depuis 1993",
+  "description": "Fabricant tunisien de matelas à ressorts et mousse certifié ISO 9001:2015 depuis 1993 à Sfax. Gammes Chaâbia, Aroussa, Amira Orthopédique, Queen, Éléphant, Plaisir et RoyalFoam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
